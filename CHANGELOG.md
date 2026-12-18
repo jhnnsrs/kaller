@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.2.3 (2026-12-18)
+
+### Bug Fixes
+
+- Runs on arkitekt 19.9, rekuest 19.7 and mikro 16.2
+  ([`95c55a4`](https://github.com/jhnnsrs/kaller/commit/95c55a4b50481ed3e8cb37a38a958d59aed8c7b2))
+
+
 ## v0.2.2 (2026-11-25)
 
 ### Bug Fixes
