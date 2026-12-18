@@ -8,14 +8,14 @@ authors = [
 ]
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "arkitekt[all]>=19.0.0",
+    "arkitekt[all]>=19.9.0",
     # alpaka.aopenai: the model, streamed through alpaka's tunnel.
     "alpaka[openai]>=4.0.0",
     # checkoutAgent (read_state).
-    "rekuest>=19.1.0",
+    "rekuest>=19.7.0",
     # The app store search (find_installable).
     "kabinet>=10.0.0",
-    "mikro>=15.0.0",
+    "mikro>=16.2.0",
     # The read-only GraphQL tools build and validate against the schemas.
     "graphql-core>=3.2",
 ]
